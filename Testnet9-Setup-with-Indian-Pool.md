@@ -13,7 +13,7 @@ git clone https://github.com/Chia-Network/chia-blockchain.git
 ```
 * Get ownership & navigate to the blockchain folder, switch to the pools branch:
 ```
-sudo chown $USER -R ../chia-blockchain/
+sudo chown $USER -R chia-blockchain/
 cd chia-blockchain
 git checkout pools.testnet9
 ```
