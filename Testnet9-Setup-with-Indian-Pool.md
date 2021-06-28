@@ -30,7 +30,6 @@ sh install.sh
 ```
 chia init
 ```
-* Testnet config has a bug where it doesn't point to testnet9 sometimes. Open `~/.chia/testnet9/config/config.yaml` and make sure every line that starts with `selected_network` correctly points at testnet9
 
 * Install Chia GUI
 ```
@@ -66,4 +65,7 @@ The “Pools” tab should now say “Pooling” and if you have plots, you shou
 You should see Points updating in a few minutes/hours depending upon the number of plots that you have. 
 
 Leave us feedback in discord.
+
+## Troubleshooting
+- Testnet config has a bug where it doesn't point to testnet9 sometimes. Open `~/.chia/testnet9/config/config.yaml` and make sure every line that starts with `selected_network` correctly points at testnet9
 
