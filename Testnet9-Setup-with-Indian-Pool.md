@@ -13,8 +13,8 @@ git clone https://github.com/Chia-Network/chia-blockchain.git
 ```
 * Navigate to the blockchain folder, switch to the pools branch:
 ```
-git checkout pools.testnet9
 cd chia-blockchain
+git checkout pools.testnet9
 ```
 * Install Chia 
 ```
