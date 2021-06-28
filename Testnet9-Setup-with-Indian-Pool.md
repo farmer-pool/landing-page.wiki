@@ -1,4 +1,3 @@
-# SETUP DETAILS:
 ## Setup Time
 * Prep and install: 10-15 mins
 * Sync: 2-3 hrs
