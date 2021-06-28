@@ -30,10 +30,6 @@ sh install.sh
 ```
 chia init
 ```
-* Configure Chia to use testnet9
-```
-chia configure --testnet t
-```
 * Testnet config has a bug where it doesn't point to testnet9 sometimes. Open `~/.chia/testnet9/config/config.yaml` and make sure every line that starts with `selected_network` correctly points at testnet9
 
 * Install Chia GUI
