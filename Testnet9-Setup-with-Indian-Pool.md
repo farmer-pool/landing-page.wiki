@@ -11,8 +11,9 @@ These instructions work on Linux/Unix. We are sure that they could be adapted fo
 ```
 git clone https://github.com/Chia-Network/chia-blockchain.git
 ```
-* Navigate to the blockchain folder, switch to the pools branch:
+* Get ownership & navigate to the blockchain folder, switch to the pools branch:
 ```
+sudo chown $USER -R ../chia-blockchain/
 cd chia-blockchain
 git checkout pools.testnet9
 ```
