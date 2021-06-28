@@ -19,7 +19,7 @@ git checkout pools.testnet9
 ```
 * Install Chia 
 ```
-sudo sh install.sh
+sh install.sh
 ```
 * Start chia virtual environment
 ```
