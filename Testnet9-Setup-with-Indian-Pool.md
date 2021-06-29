@@ -44,7 +44,6 @@ npm run electron &
 * Create a new Chia Key
 * Sync your wallet and get mojos:
 >     In order to join a pool, you need at least 1 mojo (0.000000000001 XCH) 
->     Go to http://chia-faucet.co m/ and get 1 free TXCH (takes a few minutes to receive once fully synced)
 >     Let us know on discord we will send you a few mojos
 
 * Wait till you are fully synced
